@@ -1,0 +1,90 @@
+{
+  "checked_date_macau": "2026-12-04",
+  "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+  "videos": [
+    {
+      "id": "xwh612V7UnY",
+      "url": "https://www.youtube.com/watch?v=xwh612V7UnY",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-04",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "高校羽球刘老师",
+      "duration_seconds": 280,
+      "publish_date_raw": "2026-11-27T01:30:08-08:00",
+      "caption_languages": [
+        "en"
+      ],
+      "access": "free_public",
+      "original_title": "高远球＝别降肘！肘一低，击球点瞬间塌，出球再也压不住 #羽毛球 #羽毛球教学"
+    },
+    {
+      "id": "TnoHPZvaSz8",
+      "url": "https://www.youtube.com/watch?v=TnoHPZvaSz8",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-04",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "偷吃步",
+      "duration_seconds": 313,
+      "publish_date_raw": "2026-11-30T03:00:16-08:00",
+      "caption_languages": [],
+      "access": "free_public",
+      "original_title": "殺球老是敲框打不準？高速眼動儀揭密：最後0.1秒你根本沒看球！"
+    },
+    {
+      "id": "r4A17OcE5dk",
+      "url": "https://www.youtube.com/watch?v=r4A17OcE5dk",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-04",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "羊羽",
+      "duration_seconds": 205,
+      "publish_date_raw": "2026-12-04T03:00:11-08:00",
+      "caption_languages": [],
+      "access": "free_public",
+      "original_title": "反手高远打不到底线？先看手背和拍面"
+    },
+    {
+      "id": "W5p5uygcONU",
+      "url": "https://www.youtube.com/watch?v=W5p5uygcONU",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-04",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "The Other Racket",
+      "duration_seconds": 631,
+      "publish_date_raw": "2026-11-30T06:00:34-08:00",
+      "caption_languages": [
+        "ja",
+        "id",
+        "hi",
+        "es",
+        "iw",
+        "ta",
+        "bn",
+        "fr",
+        "pl",
+        "ar",
+        "ru",
+        "en",
+        "pa",
+        "te",
+        "uk",
+        "ml",
+        "nl",
+        "it",
+        "pt",
+        "de",
+        "ko"
+      ],
+      "access": "free_public",
+      "original_title": "How to Serve in Badminton: Low, Flick and High Serve Explained"
+    }
+  ]
+}
