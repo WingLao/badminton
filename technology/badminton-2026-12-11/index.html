@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>本週羽球科技：4 支新影片｜教練科技</title>
+<meta name="description" content="看懂球拍參數表、硬框的拍比較有力嗎？分開看拍框、中管和球線、「用手腕打」會傷手肘？前臂旋前與放鬆的科學（日文）、學生 AI 專題。">
+<style>
+:root{--nav:#11241f;--nav-ink:#e8f2ec;--bg:#f4f6f2;--card:#fff;--ink:#16302a;--muted:#5d726b;--line:#d8e2dd;--brand:#0f5a46;--brand-ink:#fff;--accent:#d7f24b;--link:#0a6f8c;--code:#eef3f0;
+--blue:#2563eb;--purple:#7c3aed;--green:#15803d;--orange:#c2410c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1714;--card:#17221e;--ink:#e3ede8;--muted:#9db1a9;--line:#2a3a34;--brand:#3fae8c;--brand-ink:#08130f;--accent:#b7d43a;--link:#6cc6e0;--code:#1f2d28}}
+:root[data-theme="dark"]{--bg:#0f1714;--card:#17221e;--ink:#e3ede8;--muted:#9db1a9;--line:#2a3a34;--brand:#3fae8c;--brand-ink:#08130f;--accent:#b7d43a;--link:#6cc6e0;--code:#1f2d28}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;overflow-wrap:anywhere}
+a{color:var(--link)}
+.top{position:sticky;top:0;z-index:5;background:var(--nav);color:var(--nav-ink);display:flex;gap:2px;align-items:center;overflow-x:auto;padding:6px 10px;white-space:nowrap;box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.top .brand{color:#d7f24b;font-weight:800;letter-spacing:.02em;padding:8px 10px 8px 4px;text-decoration:none}
+.top a{color:var(--nav-ink);text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px}
+.top a:hover{background:rgba(255,255,255,.1)}
+.top a.on{background:#d7f24b;color:#16302a;font-weight:700}
+.top button{margin-left:auto;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 12px;background:transparent;color:var(--nav-ink);font:inherit;font-size:14px;cursor:pointer}
+main{max-width:920px;margin:auto;padding:24px 16px 64px}
+.crumb{font-size:14px;color:var(--muted)}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.22;margin:.35em 0;font-weight:850;letter-spacing:-.01em}
+h2{font-size:clamp(20px,4.6vw,24px);margin-top:1.9em;font-weight:800;letter-spacing:-.005em}
+main>h2::after,.rc~h2::after{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--accent);margin-top:8px}
+.meta{font-size:14px;color:var(--muted);margin:-.2em 0 .6em}
+.grid.home{grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr))}
+.card.cat{border-top:5px solid hsl(var(--h) 55% 42%)}
+.card.cat .tag{background:hsl(var(--h) 55% 42% / .12);color:hsl(var(--h) 55% 30%)}
+.card .q{font-size:14px;color:var(--muted);margin:.1em 0 .4em}
+h3{font-size:18px;margin-top:1.4em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:14px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--code);color:var(--muted);margin-right:6px}
+mark,.hl{background:var(--accent);color:#16302a;padding:0 3px;border-radius:3px}
+small,.muted{color:var(--muted)}
+img{max-width:100%;height:auto;border-radius:10px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:var(--code)}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.92em}
+pre{background:var(--code);padding:12px;border-radius:10px;overflow-x:auto}
+pre code{padding:0}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--line);color:var(--muted)}
+.callout{border:1px solid var(--line);border-left:6px solid var(--brand);border-radius:12px;padding:6px 16px;margin:16px 0;background:var(--card)}
+.callout-title{font-weight:700;margin:8px 0 4px}
+.callout.warning,.callout.important{border-left-color:var(--orange)}
+.callout.question{border-left-color:var(--purple)}
+.callout.info,.callout.note,.callout.abstract,.callout.summary{border-left-color:var(--blue)}
+.callout.tip{border-left-color:var(--green)}
+.big a{display:inline-block;margin-top:6px;padding:10px 16px;border-radius:999px;background:var(--brand);color:var(--brand-ink);text-decoration:none;font-weight:600}
+footer{margin-top:48px;font-size:14px;color:var(--muted)}
+.hero{position:relative;overflow:hidden;border-radius:22px;margin:4px 0 18px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:0;
+ background:radial-gradient(circle at 18% 12%,rgba(45,212,191,.16),transparent 38%),radial-gradient(circle at 82% 18%,rgba(125,211,252,.14),transparent 34%),linear-gradient(135deg,#fffefa,#f3f6f2);border:1px solid var(--line)}
+.court-canvas{position:relative;order:2;height:clamp(200px,28vh,250px);z-index:0}
+.hero.band .court-canvas{height:clamp(140px,18vh,170px)}
+.court-canvas canvas{display:block;width:100%!important;height:100%!important}
+.hero-text{position:relative;z-index:1;order:1;padding:18px 22px}
+@media (max-width:640px){.hero{grid-template-columns:1fr}.court-canvas{height:130px}.hero.band .court-canvas{height:100px}.hero-text{padding:14px 16px 4px}}
+.hero-text h1{margin:.1em 0 .2em}.hero-text p{margin:.3em 0}
+.hero-tip{font-size:13px;color:var(--muted)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{background:radial-gradient(circle at 18% 12%,rgba(45,212,191,.18),transparent 38%),radial-gradient(circle at 82% 18%,rgba(59,130,246,.16),transparent 34%),linear-gradient(135deg,#0d1a16,#0f1714)}}
+:root[data-theme="dark"] .hero{background:radial-gradient(circle at 18% 12%,rgba(45,212,191,.18),transparent 38%),radial-gradient(circle at 82% 18%,rgba(59,130,246,.16),transparent 34%),linear-gradient(135deg,#0d1a16,#0f1714)}
+table.wide{font-size:13px;white-space:nowrap}
+@media (max-width:640px){
+ table.cards,table.cards tbody,table.cards tr,table.cards td{display:block;width:100%}
+ table.cards thead{display:none}
+ table.cards tr{border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:6px 10px;background:var(--card)}
+ table.cards td{border:0;border-bottom:1px dashed var(--line);padding:6px 0}
+ table.cards td:last-child{border-bottom:0}
+ table.cards td[data-label]::before{content:attr(data-label);display:block;font-size:13px;color:var(--muted);font-weight:600}
+}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="網站導覽"><a class="brand" href="../../">badminton</a><a href="../../news/">最新消息</a><a href="../../learn/">學生學習</a><a href="../../technology/" class="on">教練科技</a><a href="../../research/">教練研究</a><a href="../../skills/">工具說明</a><a href="../../updates/">更新紀錄</a><button id="theme" type="button">🌙 深色</button></nav>
+<main>
+<!--weekly-videos--><p class="crumb"><a href="../">教練科技</a> › 2026 年 12 月 11 日</p>
+<h1>本週羽球科技：4 支新影片</h1>
+<p class="meta">2026 年 12 月 11 日 · 給教練 · 本週新發佈、已核對免費觀看</p>
+<div class="card"><p>本週新的發球機、感測器、AI 分析類影片不多；以下是與器材和訓練工具有關、內容足以整理的影片。依據標記：<b>A</b> 已讀字幕、<b>B</b> 依簡介與章節、<b>C</b> 只依標題。</p>
+<p class="muted">器材效果、價格與行銷說法都<mark>未驗證</mark>，採購前請小規模試用。</p></div>
+<table><thead><tr><th>編號</th><th>主題</th><th>依據</th><th>原音</th></tr></thead><tbody><tr><td>1</td><td>看懂球拍參數表：買拍前要看的 10 個數字</td><td>B</td><td>英文配音，中英字幕</td></tr><tr><td>2</td><td>硬框的拍比較有力嗎？分開看拍框、中管和球線</td><td>B</td><td>英文</td></tr><tr><td>3</td><td>「用手腕打」會傷手肘？前臂旋前與放鬆的科學（日文）</td><td>B</td><td>日文</td></tr><tr><td>4</td><td>學生 AI 專題：用 CNN-LSTM 從影片分辨 5 種羽球球種</td><td>B</td><td>英文</td></tr></tbody></table><article class="card"><small>T1 · Badminton Lab · 2026-12-11 · 片長 6:28 · 依據 B</small>
+<h3 style="margin:.3em 0"><a href="https://www.youtube.com/watch?v=R2FsVrCgbQY" target="_blank" rel="noopener">看懂球拍參數表：買拍前要看的 10 個數字</a></h3>
+<p>💡 <mark>影片簡介說：讀了 Yonex、李寧、Victor 共 169 個官方球拍頁面，各品牌寫法不同（例如 4UG5、4U5、4U (80-84 grams)、4U / G5），而且沒有一個頁面印出揮重；影片逐項解釋重量級別、拍柄、平衡點、中管軟硬、磅數、長度、拍頭、中管粗細、材料，並給出看參數表的順序。</mark></p>
+<table><thead><tr><th>項目</th><th>內容</th></tr></thead><tbody>
+<tr><td>訓練用途</td><td>可給家長和隊員買拍前做「看參數」功課；教練可用「參數表沒寫的」（揮重）解釋為甚麼同重量的拍感覺不同。</td></tr><tr><td>使用條件與成本</td><td>免費動畫影片，中英字幕；169 頁的統計是頻道自己的整理，本頁未逐項核對；不涉及產品價格。</td></tr>
+<tr><td>原音／字幕</td><td>英文配音，中英字幕</td></tr><tr><td>依據</td><td>依影片簡介與章節整理，不是逐字稿</td></tr></tbody></table>
+<p class="muted" style="font-size:14px">原標題：Can You Read a Racket&#x27;s Specs? 10 Numbers to Check Before You Buy | Badminton Explained · 2026-12-11 以未登入狀態核對可免費觀看（影片免費不代表產品免費）</p></article><article class="card"><small>T2 · Best Stringer Worldwide (BSW) · 2026-12-03 · 片長 2:00 · 依據 B</small>
+<h3 style="margin:.3em 0"><a href="https://www.youtube.com/watch?v=1hIQFGC1S-E" target="_blank" rel="noopener">硬框的拍比較有力嗎？分開看拍框、中管和球線</a></h3>
+<p>💡 <mark>影片簡介說：「打起來很脆」只是手感，不等於出球比較快；比較兩支拍要盡量對齊重量、平衡、球線型號、磅數、拍柄和穿線後時間，用同一種餵球打半殺，交替使用並記錄落點（包括失誤），沒有測速儀就把速度欄留空。</mark></p>
+<table><thead><tr><th>項目</th><th>內容</th></tr></thead><tbody>
+<tr><td>訓練用途</td><td>可做成隊員比較兩支拍的記錄卡：學會「只改一個變數、記錄落點、不把手感當成速度」。</td></tr><tr><td>使用條件與成本</td><td>兩分鐘教學短片；影片中的例子是示範用的記錄方法，不是實測結果；需要兩支規格接近的拍和一位餵球的人。</td></tr>
+<tr><td>原音／字幕</td><td>英文</td></tr><tr><td>依據</td><td>依影片簡介與章節整理，不是逐字稿</td></tr></tbody></table>
+<p class="muted" style="font-size:14px">原標題：Does a Stiffer Badminton Frame Hit Harder? Separate Hoop, Shaft and String Bed | BSW · 2026-12-11 以未登入狀態核對可免費觀看（影片免費不代表產品免費）</p></article><article class="card"><small>T3 · バドミントンを科学する · 2026-12-09 · 片長 18:10 · 依據 B</small>
+<h3 style="margin:.3em 0"><a href="https://www.youtube.com/watch?v=Wa9l62B0d3w" target="_blank" rel="noopener">「用手腕打」會傷手肘？前臂旋前與放鬆的科學（日文）</a></h3>
+<p>💡 <mark>影片簡介說：刻意折手腕打球會限制肩內旋和前臂旋前（手掌由向前轉向下的動作）這個最快的轉動，並把擊球衝擊集中在手腕肌腱，可能引起網球肘或高爾夫球肘；影片提供練習前 10 分鐘前臂放鬆與旋前啟動、30 秒自我檢查，以及每週 3 次、4 週的離心（慢慢放下）強化。</mark></p>
+<table><thead><tr><th>項目</th><th>內容</th></tr></thead><tbody>
+<tr><td>訓練用途</td><td>可作為教練設計前臂熱身與手肘保護的參考；簡介列出的「下三指放鬆→瞬間握緊」練習可放入熱身。</td></tr><tr><td>使用條件與成本</td><td>日文影片（簡介是日文），約 18 分鐘；簡介中「3 毫秒、200G」等數字與傷害機制本頁未驗證；離心強化用 1–2 公斤負重，有手肘疼痛的隊員應先看醫生或物理治療師。</td></tr>
+<tr><td>原音／字幕</td><td>日文</td></tr><tr><td>依據</td><td>依影片簡介與章節整理，不是逐字稿</td></tr></tbody></table>
+<p class="muted" style="font-size:14px">原標題：「手首で打つ」がスマッシュと肘を壊す｜前腕の回内と脱力が生む打球速度の科学【バドミントンを科学する】 · 2026-12-11 以未登入狀態核對可免費觀看（影片免費不代表產品免費）</p></article><article class="card"><small>T4 · Priyanshu Maddur · 2026-12-04 · 片長 6:48 · 依據 B</small>
+<h3 style="margin:.3em 0"><a href="https://www.youtube.com/watch?v=Pz_HkqzCpb8" target="_blank" rel="noopener">學生 AI 專題：用 CNN-LSTM 從影片分辨 5 種羽球球種</a></h3>
+<p>💡 <mark>影片簡介說：這是大學課程專題，用 ResNet-18（看單張畫面的影像模型）加兩層 LSTM（看連續動作的時間模型），把影片分成殺球、高遠球、吊球、平抽、網前球 5 類，報告測試準確率 95.76%。</mark></p>
+<table><thead><tr><th>項目</th><th>內容</th></tr></thead><tbody>
+<tr><td>訓練用途</td><td>可作為 IT 或 STEM 課的專題範例：從影片抽畫面、標記球種、訓練分類模型。</td></tr><tr><td>使用條件與成本</td><td>學生專題發表，資料集來源與大小簡介沒有說明；95.76% 準確率未驗證，也不代表比賽影片能用；拍攝學生做資料前要先取得同意。</td></tr>
+<tr><td>原音／字幕</td><td>英文</td></tr><tr><td>依據</td><td>依影片簡介與章節整理，不是逐字稿</td></tr></tbody></table>
+<p class="muted" style="font-size:14px">原標題：Badminton Shot Classification Using CNN-LSTM | ResNet-18 + Two-Layer LSTM | Deep Learning Project. · 2026-12-11 以未登入狀態核對可免費觀看（影片免費不代表產品免費）</p></article>
+<footer>badminton · 小選手，大目標 · <a href="../../">回首頁</a></footer>
+</main>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('theme');
+function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+try{var s=localStorage.getItem('theme');if(s)r.dataset.theme=s}catch(e){}
+function label(){if(b)b.textContent=cur()==='dark'?'☀️ 淺色':'🌙 深色'}
+label();if(b)b.onclick=function(){r.dataset.theme=cur()==='dark'?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}label()};
+document.querySelectorAll('table').forEach(function(t){if(t.classList.contains('wide'))return;var h=[].map.call(t.querySelectorAll('thead th'),function(x){return x.textContent.trim()});
+if(!h.length)return;t.classList.add('cards');t.querySelectorAll('tbody tr').forEach(function(tr){[].forEach.call(tr.children,function(td,i){if(h[i])td.setAttribute('data-label',h[i])})})});
+})();
+</script>
+</body>
+</html>

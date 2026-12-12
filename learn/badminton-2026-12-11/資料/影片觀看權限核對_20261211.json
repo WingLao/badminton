@@ -1,0 +1,70 @@
+{
+  "checked_date_macau": "2026-12-11",
+  "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+  "videos": [
+    {
+      "id": "wWW_9VzRFoE",
+      "url": "https://www.youtube.com/watch?v=wWW_9VzRFoE",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-11",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "偷吃步",
+      "duration_seconds": 373,
+      "publish_date_raw": "2026-12-05T00:40:59-08:00",
+      "caption_languages": [],
+      "access": "free_public",
+      "original_title": "為什麼手腕放鬆球還是飛不遠？殘酷真相：你一直在跟球拍搶著出力！"
+    },
+    {
+      "id": "zb5v0xr_gbA",
+      "url": "https://www.youtube.com/watch?v=zb5v0xr_gbA",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-11",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "羊羽",
+      "duration_seconds": 203,
+      "publish_date_raw": "2026-12-06T19:00:22-08:00",
+      "caption_languages": [],
+      "access": "free_public",
+      "original_title": "杀球想变重，左手往下摆比抡手臂更重要"
+    },
+    {
+      "id": "uhE2_qhS7Xo",
+      "url": "https://www.youtube.com/watch?v=uhE2_qhS7Xo",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-11",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "Marina Sportz",
+      "duration_seconds": 132,
+      "publish_date_raw": "2026-12-08T15:30:40-08:00",
+      "caption_languages": [
+        "en"
+      ],
+      "access": "free_public",
+      "original_title": "Badminton: Want a Harder Badminton Smash? Do These 5 Drills! 🏸"
+    },
+    {
+      "id": "vBEUOMseTYY",
+      "url": "https://www.youtube.com/watch?v=vBEUOMseTYY",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-11",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "Badminton Lab",
+      "duration_seconds": 347,
+      "publish_date_raw": "2026-12-06T12:00:00-08:00",
+      "caption_languages": [
+        "en"
+      ],
+      "access": "free_public",
+      "original_title": "Footwork Too Slow? A 10-Minute-a-Day Plan | Badminton Explained"
+    }
+  ]
+}

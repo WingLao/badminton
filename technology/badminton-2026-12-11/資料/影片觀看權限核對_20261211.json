@@ -1,0 +1,75 @@
+{
+  "checked_date_macau": "2026-12-11",
+  "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+  "videos": [
+    {
+      "id": "R2FsVrCgbQY",
+      "url": "https://www.youtube.com/watch?v=R2FsVrCgbQY",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-11",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "Badminton Lab",
+      "duration_seconds": 388,
+      "publish_date_raw": "2026-12-11T00:00:27-08:00",
+      "caption_languages": [
+        "en"
+      ],
+      "access": "free_public",
+      "original_title": "Can You Read a Racket's Specs? 10 Numbers to Check Before You Buy | Badminton Explained"
+    },
+    {
+      "id": "1hIQFGC1S-E",
+      "url": "https://www.youtube.com/watch?v=1hIQFGC1S-E",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-11",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "Best Stringer Worldwide (BSW)",
+      "duration_seconds": 120,
+      "publish_date_raw": "2026-12-03T16:55:05-08:00",
+      "caption_languages": [
+        "en",
+        "en"
+      ],
+      "access": "free_public",
+      "original_title": "Does a Stiffer Badminton Frame Hit Harder? Separate Hoop, Shaft and String Bed | BSW"
+    },
+    {
+      "id": "Wa9l62B0d3w",
+      "url": "https://www.youtube.com/watch?v=Wa9l62B0d3w",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-11",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "バドミントンを科学する",
+      "duration_seconds": 1090,
+      "publish_date_raw": "2026-12-09T19:33:21-08:00",
+      "caption_languages": [
+        "ja"
+      ],
+      "access": "free_public",
+      "original_title": "「手首で打つ」がスマッシュと肘を壊す｜前腕の回内と脱力が生む打球速度の科学【バドミントンを科学する】"
+    },
+    {
+      "id": "Pz_HkqzCpb8",
+      "url": "https://www.youtube.com/watch?v=Pz_HkqzCpb8",
+      "method": "anonymous YouTube watch-page player response; no account or cookies supplied",
+      "checked_date_macau": "2026-12-11",
+      "player_status": "OK",
+      "reason": "",
+      "has_streams": true,
+      "channel": "Priyanshu Maddur",
+      "duration_seconds": 408,
+      "publish_date_raw": "2026-12-04T03:21:37-08:00",
+      "caption_languages": [
+        "en"
+      ],
+      "access": "free_public",
+      "original_title": "Badminton Shot Classification Using CNN-LSTM | ResNet-18 + Two-Layer LSTM | Deep Learning Project."
+    }
+  ]
+}

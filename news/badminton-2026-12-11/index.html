@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>本週新文獻 2026-12-11｜最新消息</title>
+<meta name="description" content="2026-12-11 羽球與動作學習、發展、控制新論文 16 篇。">
+<style>
+:root{--nav:#11241f;--nav-ink:#e8f2ec;--bg:#f4f6f2;--card:#fff;--ink:#16302a;--muted:#5d726b;--line:#d8e2dd;--brand:#0f5a46;--brand-ink:#fff;--accent:#d7f24b;--link:#0a6f8c;--code:#eef3f0;
+--blue:#2563eb;--purple:#7c3aed;--green:#15803d;--orange:#c2410c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1714;--card:#17221e;--ink:#e3ede8;--muted:#9db1a9;--line:#2a3a34;--brand:#3fae8c;--brand-ink:#08130f;--accent:#b7d43a;--link:#6cc6e0;--code:#1f2d28}}
+:root[data-theme="dark"]{--bg:#0f1714;--card:#17221e;--ink:#e3ede8;--muted:#9db1a9;--line:#2a3a34;--brand:#3fae8c;--brand-ink:#08130f;--accent:#b7d43a;--link:#6cc6e0;--code:#1f2d28}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;overflow-wrap:anywhere}
+a{color:var(--link)}
+.top{position:sticky;top:0;z-index:5;background:var(--nav);color:var(--nav-ink);display:flex;gap:2px;align-items:center;overflow-x:auto;padding:6px 10px;white-space:nowrap;box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.top .brand{color:#d7f24b;font-weight:800;letter-spacing:.02em;padding:8px 10px 8px 4px;text-decoration:none}
+.top a{color:var(--nav-ink);text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px}
+.top a:hover{background:rgba(255,255,255,.1)}
+.top a.on{background:#d7f24b;color:#16302a;font-weight:700}
+.top button{margin-left:auto;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 12px;background:transparent;color:var(--nav-ink);font:inherit;font-size:14px;cursor:pointer}
+main{max-width:920px;margin:auto;padding:24px 16px 64px}
+.crumb{font-size:14px;color:var(--muted)}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.22;margin:.35em 0;font-weight:850;letter-spacing:-.01em}
+h2{font-size:clamp(20px,4.6vw,24px);margin-top:1.9em;font-weight:800;letter-spacing:-.005em}
+main>h2::after,.rc~h2::after{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--accent);margin-top:8px}
+.meta{font-size:14px;color:var(--muted);margin:-.2em 0 .6em}
+.grid.home{grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr))}
+.card.cat{border-top:5px solid hsl(var(--h) 55% 42%)}
+.card.cat .tag{background:hsl(var(--h) 55% 42% / .12);color:hsl(var(--h) 55% 30%)}
+.card .q{font-size:14px;color:var(--muted);margin:.1em 0 .4em}
+h3{font-size:18px;margin-top:1.4em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:14px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--code);color:var(--muted);margin-right:6px}
+mark,.hl{background:var(--accent);color:#16302a;padding:0 3px;border-radius:3px}
+small,.muted{color:var(--muted)}
+img{max-width:100%;height:auto;border-radius:10px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:var(--code)}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.92em}
+pre{background:var(--code);padding:12px;border-radius:10px;overflow-x:auto}
+pre code{padding:0}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--line);color:var(--muted)}
+.callout{border:1px solid var(--line);border-left:6px solid var(--brand);border-radius:12px;padding:6px 16px;margin:16px 0;background:var(--card)}
+.callout-title{font-weight:700;margin:8px 0 4px}
+.callout.warning,.callout.important{border-left-color:var(--orange)}
+.callout.question{border-left-color:var(--purple)}
+.callout.info,.callout.note,.callout.abstract,.callout.summary{border-left-color:var(--blue)}
+.callout.tip{border-left-color:var(--green)}
+.big a{display:inline-block;margin-top:6px;padding:10px 16px;border-radius:999px;background:var(--brand);color:var(--brand-ink);text-decoration:none;font-weight:600}
+footer{margin-top:48px;font-size:14px;color:var(--muted)}
+.hero{position:relative;overflow:hidden;border-radius:22px;margin:4px 0 18px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:0;
+ background:radial-gradient(circle at 18% 12%,rgba(45,212,191,.16),transparent 38%),radial-gradient(circle at 82% 18%,rgba(125,211,252,.14),transparent 34%),linear-gradient(135deg,#fffefa,#f3f6f2);border:1px solid var(--line)}
+.court-canvas{position:relative;order:2;height:clamp(200px,28vh,250px);z-index:0}
+.hero.band .court-canvas{height:clamp(140px,18vh,170px)}
+.court-canvas canvas{display:block;width:100%!important;height:100%!important}
+.hero-text{position:relative;z-index:1;order:1;padding:18px 22px}
+@media (max-width:640px){.hero{grid-template-columns:1fr}.court-canvas{height:130px}.hero.band .court-canvas{height:100px}.hero-text{padding:14px 16px 4px}}
+.hero-text h1{margin:.1em 0 .2em}.hero-text p{margin:.3em 0}
+.hero-tip{font-size:13px;color:var(--muted)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{background:radial-gradient(circle at 18% 12%,rgba(45,212,191,.18),transparent 38%),radial-gradient(circle at 82% 18%,rgba(59,130,246,.16),transparent 34%),linear-gradient(135deg,#0d1a16,#0f1714)}}
+:root[data-theme="dark"] .hero{background:radial-gradient(circle at 18% 12%,rgba(45,212,191,.18),transparent 38%),radial-gradient(circle at 82% 18%,rgba(59,130,246,.16),transparent 34%),linear-gradient(135deg,#0d1a16,#0f1714)}
+table.wide{font-size:13px;white-space:nowrap}
+@media (max-width:640px){
+ table.cards,table.cards tbody,table.cards tr,table.cards td{display:block;width:100%}
+ table.cards thead{display:none}
+ table.cards tr{border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:6px 10px;background:var(--card)}
+ table.cards td{border:0;border-bottom:1px dashed var(--line);padding:6px 0}
+ table.cards td:last-child{border-bottom:0}
+ table.cards td[data-label]::before{content:attr(data-label);display:block;font-size:13px;color:var(--muted);font-weight:600}
+}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="網站導覽"><a class="brand" href="../../">badminton</a><a href="../../news/" class="on">最新消息</a><a href="../../learn/">學生學習</a><a href="../../technology/">教練科技</a><a href="../../research/">教練研究</a><a href="../../skills/">工具說明</a><a href="../../updates/">更新紀錄</a><button id="theme" type="button">🌙 深色</button></nav>
+<main>
+<p class="crumb"><a href="../">最新消息</a> › 2026 年 12 月 11 日</p><h1>本週新文獻：2026 年 12 月 11 日</h1><p class="meta">搜尋期間 2026-12-03 至 2026-12-11 · 期刊論文 · 共 16 篇（羽球 12、動作學習 2、動作發展 0、動作控制 2）</p><div class="card"><p>每星期五晚上搜尋 OpenAlex 與 PubMed 的新發表論文：羽球，以及與運動、技能或兒童相關的動作學習、動作發展、動作控制研究。已篩掉工程、臨床醫學等不相關的論文。中文重點只寫摘要提到的研究目的、方法或結果，<mark>沒有讀全文</mark>；按題目會開到原出處。</p><p class="muted">找到 42 篇，保留 16 篇。</p></div><h2 id="羽球">羽球（12 篇）</h2><article class="card"><small>2026-11-25 · Frontiers in physiology</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.3389/fphys.2026.2004455" target="_blank" rel="noopener">訓練方式對羽球選手計時敏捷與變向表現的比較效果：系統性回顧與網絡統合分析</a></h3><p>比較不同訓練方式對羽球選手敏捷與變向表現的效果（系統性回顧與網絡統合分析；只有題名，未取得摘要）。</p><p class="muted" style="font-size:14px">原題：Comparative effects of training modalities on timed agility and change-of-direction performance in badminton players: a systematic review and network meta-analysis<br>Liu Y、Zheng X · 依題名整理</p></article><article class="card"><small>2026-12-03 · European Journal of Physical Education and Sport · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.13187/ejpe.2026.1.9" target="_blank" rel="noopener">羽毛球（球體）改良的專利活動分析</a></h3><p>分析國際專利分類 A63B 67/18 的發明與新型專利，歸納出合成羽毛取代天然羽毛、空氣動力與飛行穩定、旋轉與速度控制、球頭與平衡改良、內建電子供訓練與判決五個方向，並提出經典、合成、混合、創新四類球的形態矩陣。</p><p class="muted" style="font-size:14px">原題：Patent Activity on Improving the Badminton Shuttlecock<br> · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-03 · Multidisciplinary Indonesian Center Journal · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.62567/micjo.v4i1.3704" target="_blank" rel="noopener">巨港第 222 國立小學羽球課外活動的實施（質性描述研究）</a></h3><p>以觀察、訪談、文件與問卷描述小學羽球課外活動的管理：學校依學生興趣、指導者、場地與預算決定活動，困難包括時間衝突、場地與經費有限、出席不穩定與教練不足，並以出席、參與、表現與比賽參加情況評估。</p><p class="muted" style="font-size:14px">原題：IMPLEMENTATION OF BADMINTON EXTRACURRICULAR ACTIVITIES AT SD NEGERI 222 PALEMBANG<br>Ni Wayan Nensi Ariany、Tiara Sari Devi、Sultan Pratama 等 · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-04 · Retos · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.47197/retos.v85.120197" target="_blank" rel="noopener">哥倫比亞 INDERVALLE 羽球選手的生理特徵：身體組成與血乳酸</a></h3><p>20 名選手（男 11、女 9，平均 18.3 歲）的橫斷面描述研究：平均體脂 18.08%，運動後血乳酸由 1.34 升至 4.49 mmol/L，男選手肌肉量較多、體脂較低、反應測試（Blazepod）較好；作者提醒性別差異受成熟度與訓練經驗影響，應謹慎解讀（西班牙文論文）。</p><p class="muted" style="font-size:14px">原題：Perfil fisiológico en deportistas de Bádminton de INDERVALLE: análisis de composición corporal y niveles de lactato<br>Gerardo Alberto Moreno Medina、Cristian Leonardo Cepeda Barajas、Fernando Alberto Bohórquez Campos 等 · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-04 · PLoS ONE · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.1371/journal.pone.0362967" target="_blank" rel="noopener">羽球的無標記姿勢估計：運動學精度有限，但可用於穩定的動作型態辨識</a></h3><p>6 名男選手各打 210 球，同時以光學動作捕捉與仿轉播單鏡頭錄影比較；AlphaPose 與 MediaPipe 的關節角度誤差達 17–36 度，不適合精確測量，但分類模型仍可用（握拍分類 F1 最高 0.98），作者認為適合比賽型態分析而非精確生物力學測量。</p><p class="muted" style="font-size:14px">原題：Markerless pose estimation in badminton: Limited kinematic accuracy but opportunities for consistent pattern detection for in situ performance analysis<br>Julian Quah Jian Tan、Chaitanya Dhananjay Jadhav、Smitha Saravanan 等 · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-04 · Adolescencia e Saude · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.67440/ahj.v21i14s.4374" target="_blank" rel="noopener">下肢增強式訓練單獨與合併按摩槍治療對羽球選手本體感覺與平衡的比較</a></h3><p>84 名 18–24 歲休閒羽球選手分兩組，每週 4 次共 6 週，兩組 Y 平衡測驗與關節角度重現都進步，合併按摩槍組進步顯著較多；分組採連續取樣，非隨機。</p><p class="muted" style="font-size:14px">原題：Comparative Effect of Lower Limb Plyometric Training and Plyometric Training Combined With Percussion Massage Therapy on Proprioception and Balance in Badminton Players<br>Muskan Munavar Shaikh (PT)、Amrutkuvar Rayjade、Sahil Rajaram More · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-07 · BMC Sports Science Medicine and Rehabilitation · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.1186/s13102-026-02317-0" target="_blank" rel="noopener">表面肌電與慣性感測器（sEMG–IMU）結合辨識羽球擊球動作並描述上肢動作特徵</a></h3><p>12 名右手持拍、受訓至少 5 年的男選手打 7 種擊球，以腕部 IMU 加前臂、肱三頭肌、後三角肌肌電訊號訓練 1D-CNN，跨受試者分類 macro-F1 平均 98.23%，比只用 IMU 高約 1.18 個百分點；不同擊球的肌肉啟動時機也不同。</p><p class="muted" style="font-size:14px">原題：Multimodal sEMG–IMU sensing for badminton stroke recognition and upper-limb movement characterization in male players<br>Guohan Jin、Xingchong Li、Zhiyu Li · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-07 · DIDACTA : Journal Of Educational Studies · 開放取用</small><h3 style="margin:.3em 0"><a href="https://journal.sychostrategy.com/index.php/ddt/article/view/130" target="_blank" rel="noopener">手臂肌力與柔軟度和羽球反手高遠球成績的關係（相關研究）</a></h3><p>10 名私人羽球會男選手中，60 秒伏地挺身（r=0.731）與坐姿體前彎（r=0.786）都和反手高遠球落點分數顯著相關，兩者合併 R=0.862；樣本很小、只是相關（印尼文論文）。</p><p class="muted" style="font-size:14px">原題：Hubungan Kekuatan Otot Lengan dan Fleksibilitas dengan Hasil Pukulan Backhand Clear pada Atlet Privat Badminton Saptamarga<br>Muhammad Hairi · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-08 · Journal of chemical health risks · 開放取用</small><h3 style="margin:.3em 0"><a href="https://jchr.org/index.php/JCHR/article/view/18131" target="_blank" rel="noopener">對比訓練與擾動訓練改善羽球選手動態平衡與敏捷的比較</a></h3><p>30 名 18–25 歲選手隨機分兩組訓練 8 週（每週 3 次），兩組都進步；擾動訓練組 Y 平衡分數進步較多（84.53→91.53），對比訓練組 T 字敏捷測驗進步較多（10.56→9.45 秒）。</p><p class="muted" style="font-size:14px">原題：Effectiveness of Contrast Training Versus Perturbation Training on Improvement of Dynamic Balance and Agility Among Badminton Players<br>Jayaseelan. V.K · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-08 · International Journal of Innovative Science and Research Technology (IJISRT) · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.38124/ijisrt/26dec207" target="_blank" rel="noopener">精英與休閒羽球選手膕繩肌肌力、柔軟度與敏捷的比較（橫斷面研究）</a></h3><p>比較印度賈爾岡精英與休閒羽球選手的膕繩肌肌力、柔軟度與敏捷（取得的摘要只有研究目的，未列結果）。</p><p class="muted" style="font-size:14px">原題：Comparison of Hamstring Muscle Strength, Flexibility and Agility Between Elite and Recreational Badminton Athletes in Jalgaon: A Cross-Sectional Study<br>Yutika Rajiv Lokhande、Divya Patil、Jaywant Nagulkar · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-09 · Journal of Multidisciplinary in Humanities and Social Sciences · 開放取用</small><h3 style="margin:.3em 0"><a href="https://so04.tci-thaijo.org/index.php/jmhs1_s/article/view/288713" target="_blank" rel="noopener">TPSR（個人與社會責任教學模式）用於大專羽球課的效果</a></h3><p>80 名高職院校羽球選修生分兩組（各 40 人），TPSR 組責任感問卷（PSRQ）各項分數都高於傳統教學組；兩種教法都提升羽球技術，TPSR 組在後場技術表現較好。</p><p class="muted" style="font-size:14px">原題：The Effect of the TPSR Teaching Model on Badminton Courses for Students at Wuxi Vocational Institute of Commerce<br>Cheng Xu、Kreeta Promthep · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-10 · The Transactions of The Korean Institute of Electrical Engineers</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.5370/kiee.2026.75.12.3742" target="_blank" rel="noopener">羽球、擊劍與排球選手自選步速與「走快一點」指令下的足底壓力與壓力中心比較</a></h3><p>29 名成年選手共 923 步的探索性研究，聽到「走快一點」後觸地時間縮短幅度依項目不同（羽球 −0.263 秒、擊劍 −0.342 秒、排球 −0.387 秒）；作者說明這是組別差異描述，不代表專項訓練造成，且樣本小、性別不均。</p><p class="muted" style="font-size:14px">原題：Comparison of Plantar-Pressure-System Loading and Center of Pressure Characteristics during Self-Selected and Instructed Faster Walking in Badminton, Fencing, and Volleyball Athletes<br>Yujin Oh、Kyounghoon Chai、Hyebeen Kim 等 · 依摘要整理，未讀全文</p></article><h2 id="動作學習">動作學習（2 篇）</h2><article class="card"><small>2026-12-04 · International Journal of Educational Sciences and Arts · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.59992/ijesa.2026.v5n12p3" target="_blank" rel="noopener">沙特阿拉伯焦夫地區女體育教師應用動作學習原則的程度（問卷調查）</a></h3><p>13 名初中女體育教師填寫 27 題問卷，個別差異、增強、懲罰三個範疇的平均分都在 2.9 左右，屬「高度應用」；作者建議持續追蹤學生進步並多樣化增強方式。</p><p class="muted" style="font-size:14px">原題：The Extent to Which Female Physical Education Teachers Apply Motor Theory Principles in Al-Jouf Region<br>Reem Alsalem、Aljouf Alghadhban、Nouf Alsiyat 等 · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-08 · Lecture Notes in Education Psychology and Public Media · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.54254/2753-7048/2027.kl39905" target="_blank" rel="noopener">科技輔助運動學習中的數位回饋：以遊戲設計原則改善高爾夫技能學習（文獻分析）</a></h3><p>以文獻分析討論回饋循環、能力與進度可視化、挑戰與技能平衡三個遊戲設計與動作學習的連結，認為持續回饋、看得見的進度與因人調整的回饋，可能幫助學習者理解表現並在反覆練習中修正（理論分析，無實證數據）。</p><p class="muted" style="font-size:14px">原題：Digital Feedback in Technology-Enhanced Sports Learning: Applying Game Design Principles to Golf Skill Development<br>Jiafan Zhou · 依摘要整理，未讀全文</p></article><h2 id="動作發展">動作發展（0 篇）</h2><p class="muted">本週沒有符合條件的新論文。</p><h2 id="動作控制">動作控制（2 篇）</h2><article class="card"><small>2026-12-03 · Health Technologies · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.58962/ht.344" target="_blank" rel="noopener">綜合穩定訓練對 12–13 歲足球員姿勢控制與變向表現的影響</a></h3><p>16 名青少年足球員進行三個月彈力帶、不穩定支撐、走繩與動作控制任務訓練，實驗組 Illinois 敏捷（有球／無球）、坐姿跳、Romberg 與平板支撐前後測顯著進步；作者提醒樣本小、未做組間變化量的正式比較。</p><p class="muted" style="font-size:14px">原題：Effects of Comprehensive Stabilization Training on Postural Control and Change-of-Direction Performance in 12–13-Year-Old Soccer Players<br>O.A. Ryepko、Євген Миколайович Тимко · 依摘要整理，未讀全文</p></article><article class="card"><small>2026-12-09 · International Journal of Social Science and Human Research · 開放取用</small><h3 style="margin:.3em 0"><a href="https://doi.org/10.5281/zenodo.24997391" target="_blank" rel="noopener">認知—動作雙重任務訓練對籃球初學者運球表現的影響</a></h3><p>10 名大學籃球初學者 6 週（每週 3 次）邊運球邊做視覺辨認、口算與聽覺反應任務，運球測驗完成時間縮短；摘要對設計的描述前後不一（單組前後測又提到對照組），結果需謹慎看待。</p><p class="muted" style="font-size:14px">原題：Effects of Cognitive-Motor Dual-Task Training on Basketball Dribbling Performance in Beginners<br>Fitrya Mustika Andriani、Muhammad Sazeli Rifki、Tjung Hauw Sin 等 · 依摘要整理，未讀全文</p></article>
+<footer>badminton · 小選手，大目標 · <a href="../../">回首頁</a></footer>
+</main>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('theme');
+function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+try{var s=localStorage.getItem('theme');if(s)r.dataset.theme=s}catch(e){}
+function label(){if(b)b.textContent=cur()==='dark'?'☀️ 淺色':'🌙 深色'}
+label();if(b)b.onclick=function(){r.dataset.theme=cur()==='dark'?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}label()};
+document.querySelectorAll('table').forEach(function(t){if(t.classList.contains('wide'))return;var h=[].map.call(t.querySelectorAll('thead th'),function(x){return x.textContent.trim()});
+if(!h.length)return;t.classList.add('cards');t.querySelectorAll('tbody tr').forEach(function(tr){[].forEach.call(tr.children,function(td,i){if(h[i])td.setAttribute('data-label',h[i])})})});
+})();
+</script>
+</body>
+</html>
