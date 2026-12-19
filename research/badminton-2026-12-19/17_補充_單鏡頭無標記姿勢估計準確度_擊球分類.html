@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>17｜補充：單鏡頭無標記姿勢估計準確度與擊球分類｜教練研究</title>
+<meta name="description" content="2026-12-04 新發表一篇：6 名成年男性羽球選手在實驗室以模擬轉播角度的單鏡頭拍攝，AlphaPose 與 MediaPipe 算出的關節角度與標記式動作捕捉相比誤差很大，但同一套姿勢資料仍可用作擊球偵測、握拍分類與擊球種類分類；標明延伸哪一章。">
+<style>
+:root{--nav:#11241f;--nav-ink:#e8f2ec;--bg:#f4f6f2;--card:#fff;--ink:#16302a;--muted:#5d726b;--line:#d8e2dd;--brand:#0f5a46;--brand-ink:#fff;--accent:#d7f24b;--link:#0a6f8c;--code:#eef3f0;
+--blue:#2563eb;--purple:#7c3aed;--green:#15803d;--orange:#c2410c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1714;--card:#17221e;--ink:#e3ede8;--muted:#9db1a9;--line:#2a3a34;--brand:#3fae8c;--brand-ink:#08130f;--accent:#b7d43a;--link:#6cc6e0;--code:#1f2d28}}
+:root[data-theme="dark"]{--bg:#0f1714;--card:#17221e;--ink:#e3ede8;--muted:#9db1a9;--line:#2a3a34;--brand:#3fae8c;--brand-ink:#08130f;--accent:#b7d43a;--link:#6cc6e0;--code:#1f2d28}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif;overflow-wrap:anywhere}
+a{color:var(--link)}
+.top{position:sticky;top:0;z-index:5;background:var(--nav);color:var(--nav-ink);display:flex;gap:2px;align-items:center;overflow-x:auto;padding:6px 10px;white-space:nowrap;box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.top .brand{color:#d7f24b;font-weight:800;letter-spacing:.02em;padding:8px 10px 8px 4px;text-decoration:none}
+.top a{color:var(--nav-ink);text-decoration:none;padding:8px 12px;border-radius:999px;font-size:15px}
+.top a:hover{background:rgba(255,255,255,.1)}
+.top a.on{background:#d7f24b;color:#16302a;font-weight:700}
+.top button{margin-left:auto;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 12px;background:transparent;color:var(--nav-ink);font:inherit;font-size:14px;cursor:pointer}
+main{max-width:920px;margin:auto;padding:24px 16px 64px}
+.crumb{font-size:14px;color:var(--muted)}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.22;margin:.35em 0;font-weight:850;letter-spacing:-.01em}
+h2{font-size:clamp(20px,4.6vw,24px);margin-top:1.9em;font-weight:800;letter-spacing:-.005em}
+main>h2::after,.rc~h2::after{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--accent);margin-top:8px}
+.meta{font-size:14px;color:var(--muted);margin:-.2em 0 .6em}
+.grid.home{grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr))}
+.card.cat{border-top:5px solid hsl(var(--h) 55% 42%)}
+.card.cat .tag{background:hsl(var(--h) 55% 42% / .12);color:hsl(var(--h) 55% 30%)}
+.card .q{font-size:14px;color:var(--muted);margin:.1em 0 .4em}
+h3{font-size:18px;margin-top:1.4em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:14px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--code);color:var(--muted);margin-right:6px}
+mark,.hl{background:var(--accent);color:#16302a;padding:0 3px;border-radius:3px}
+small,.muted{color:var(--muted)}
+img{max-width:100%;height:auto;border-radius:10px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:var(--code)}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.92em}
+pre{background:var(--code);padding:12px;border-radius:10px;overflow-x:auto}
+pre code{padding:0}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--line);color:var(--muted)}
+.callout{border:1px solid var(--line);border-left:6px solid var(--brand);border-radius:12px;padding:6px 16px;margin:16px 0;background:var(--card)}
+.callout-title{font-weight:700;margin:8px 0 4px}
+.callout.warning,.callout.important{border-left-color:var(--orange)}
+.callout.question{border-left-color:var(--purple)}
+.callout.info,.callout.note,.callout.abstract,.callout.summary{border-left-color:var(--blue)}
+.callout.tip{border-left-color:var(--green)}
+.big a{display:inline-block;margin-top:6px;padding:10px 16px;border-radius:999px;background:var(--brand);color:var(--brand-ink);text-decoration:none;font-weight:600}
+footer{margin-top:48px;font-size:14px;color:var(--muted)}
+.hero{position:relative;overflow:hidden;border-radius:22px;margin:4px 0 18px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:0;
+ background:radial-gradient(circle at 18% 12%,rgba(45,212,191,.16),transparent 38%),radial-gradient(circle at 82% 18%,rgba(125,211,252,.14),transparent 34%),linear-gradient(135deg,#fffefa,#f3f6f2);border:1px solid var(--line)}
+.court-canvas{position:relative;order:2;height:clamp(200px,28vh,250px);z-index:0}
+.hero.band .court-canvas{height:clamp(140px,18vh,170px)}
+.court-canvas canvas{display:block;width:100%!important;height:100%!important}
+.hero-text{position:relative;z-index:1;order:1;padding:18px 22px}
+@media (max-width:640px){.hero{grid-template-columns:1fr}.court-canvas{height:130px}.hero.band .court-canvas{height:100px}.hero-text{padding:14px 16px 4px}}
+.hero-text h1{margin:.1em 0 .2em}.hero-text p{margin:.3em 0}
+.hero-tip{font-size:13px;color:var(--muted)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{background:radial-gradient(circle at 18% 12%,rgba(45,212,191,.18),transparent 38%),radial-gradient(circle at 82% 18%,rgba(59,130,246,.16),transparent 34%),linear-gradient(135deg,#0d1a16,#0f1714)}}
+:root[data-theme="dark"] .hero{background:radial-gradient(circle at 18% 12%,rgba(45,212,191,.18),transparent 38%),radial-gradient(circle at 82% 18%,rgba(59,130,246,.16),transparent 34%),linear-gradient(135deg,#0d1a16,#0f1714)}
+table.wide{font-size:13px;white-space:nowrap}
+@media (max-width:640px){
+ table.cards,table.cards tbody,table.cards tr,table.cards td{display:block;width:100%}
+ table.cards thead{display:none}
+ table.cards tr{border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:6px 10px;background:var(--card)}
+ table.cards td{border:0;border-bottom:1px dashed var(--line);padding:6px 0}
+ table.cards td:last-child{border-bottom:0}
+ table.cards td[data-label]::before{content:attr(data-label);display:block;font-size:13px;color:var(--muted);font-weight:600}
+}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="網站導覽"><a class="brand" href="../../">badminton</a><a href="../../news/">最新消息</a><a href="../../learn/">學生學習</a><a href="../../technology/">教練科技</a><a href="../../research/" class="on">教練研究</a><a href="../../skills/">工具說明</a><a href="../../updates/">更新紀錄</a><button id="theme" type="button">🌙 深色</button></nav>
+<main>
+<p class="crumb"><a href="../">教練研究</a> › <a href="index.html">本期目錄</a></p><h1 id="17補充單鏡頭無標記姿勢估計準確度與擊球分類">17｜補充：單鏡頭無標記姿勢估計準確度與擊球分類</h1><p class="meta">教練研究 · 整理日期 2026-12-11 · 依原研究整理，不是原文全文</p>
+<p>返回 <a href="00_羽球研究總覽.html">00_羽球研究總覽</a>；相關章節：<a href="08_教練實務整合_從研究到課表.html">08_教練實務整合_從研究到課表</a>、<a href="13_補充_影片回饋_教練溝通_精英嚴重傷病.html">13_補充_影片回饋_教練溝通_精英嚴重傷病</a>、<a href="16_補充_青少年加速度強度偽標籤.html">16_補充_青少年加速度強度偽標籤</a>。</p>
+<div class="callout summary">
+<p class="callout-title">📌 一分鐘看完</p>
+
+<ul>
+<li><strong>用手機或一般攝影機、模擬轉播角度的單一鏡頭做無標記姿勢估計，算出來的關節角度不能當作精確的生物力學測量</strong>：6 名成年男性羽球選手、311,411 格畫面，與標記式動作捕捉相比，關節角度平均絕對誤差（MAE）為 17.00°–36.28°，系統間一致性 ICC 0.02–0.70。但同一套姿勢資料拿來做「有沒有擊球」「正手／反手／頭頂握拍」「21 類擊球種類」的分類，留一人測試的 macro-F1 仍可用：擊球偵測最佳 0.845（標記式 2D），握拍分類最佳 0.976（MediaPipe 2D），擊球種類最佳 0.759（標記式 3D）。→ 延伸 13 章影片回饋、16 章「高準確率不等於量到想量的東西」。</li>
+</ul>
+</div>
+
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>研究</th>
+<th>延伸章節</th>
+<th>設計</th>
+<th>證據</th>
+<th>一句話</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Tan 等 2026</td>
+<td>08、13、16</td>
+<td>方法比較研究；標記式與無標記同步記錄；留一人測試分類（n=6）</td>
+<td>🔵</td>
+<td>單鏡頭無標記姿勢估計不適合量關節角度，但可用作擊球事件與種類的半自動標註；不是訓練介入</td>
+</tr>
+</tbody>
+</table>
+<div class="callout warning">
+<p class="callout-title">⚠️ 判讀總則</p>
+
+<p>這篇不是訓練介入，沒有比較任何教學或訓練方法，也沒有在真實比賽影片上測試。分類結果來自實驗室餵球、每人 210 拍，最終測試只留了一名選手。分類準確率高，不代表關節角度量得準；反過來，角度誤差大，也不代表姿勢資料完全不能用。第 16 章 Nazarudin 等同樣提醒：模型表現好，要先問它量的是甚麼。本章「教練應用」是依現有證據推論的合理做法。</p>
+</div>
+
+<h2 id="1-模擬轉播角度的單鏡頭無標記姿勢估計的角度誤差與擊球分類延伸-13-章影片回饋08-章動作學習16-章方法學判讀">1. 模擬轉播角度的單鏡頭：無標記姿勢估計的角度誤差與擊球分類（延伸 13 章影片回饋、08 章動作學習、16 章方法學判讀）</h2>
+<p><strong>文獻與出處</strong>：Tan、Jadhav、Saravanan、Guignard、Komar（2026），<em>Markerless pose estimation in badminton: Limited kinematic accuracy but opportunities for consistent pattern detection for in situ performance analysis</em>，<em>PLoS One</em>，21(12)，e0362967；2026-12-04 發表；開放取用（CC BY 4.0）。<a href="https://doi.org/10.1371/journal.pone.0362967">DOI</a>。原文：<code>羽球專項原文PDF/2026_Tan_et_al_Markerless_pose_estimation_badminton_kinematic_accuracy_pattern_detection.pdf</code>。作者單位：新加坡南洋理工大學國立教育學院體育與運動科學系、南洋理工大學計算機與數據科學學院；共同作者 Brice Guignard 任職法國里昂第一大學 LIBM 人體動作科學跨大學實驗室。通訊作者：John Komar（南洋理工大學國立教育學院）。倫理審查：大學機構審查委員會（IRB-2023–442），書面知情同意。資助：第一作者獲南洋理工大學研究獎學金（NTU-RSS）；另屬 National Institute of Education Academic Research Fund（NIE-AcRF RI 07/23 JK）；資助者未參與設計、資料收集與分析。作者聲明無利益衝突。收稿 2026-02-18，接受 2026-11-02。</p>
+<ul>
+<li><p><strong>研究方法</strong>：方法比較研究，同一名選手同時用標記式動作捕捉與單鏡頭影片記錄，比較無標記姿勢估計的運動學準確度，並測試姿勢資料能否支援擊球偵測與分類。</p>
+<ul>
+<li>樣本：6 名男性羽球選手（其中 1 名左撇子）；年齡 27.67 ± 4.89 歲；身高 1.72 ± 0.06 m；體重 66.83 ± 8.33 kg。納入條件為有比賽經驗、過去 12 個月每週至少訓練一次；排除過去三個月有影響運動的受傷。作者未報告競技水平或排名。</li>
+<li>情境：實驗室半個單打球場（5.18 m × 6.70 m），由研究人員餵球，選手按指定擊球種類回擊；42 種擊球（技術 × 正反手 × 直線／斜線），每種至少 5 次成功，每人共 210 拍成功擊球。</li>
+<li>器材：Sony FDR-AX33 攝影機架在球場後方 4 m 高三腳架，模擬轉播角度（參考 5 段轉播影片：下傾角中位數 40.7°，側向偏移中位數 −2.24°），1920 × 1080、50 fps。標記式系統為 20 鏡頭 Qualisys（QTM），240 Hz，31 個反光標記。</li>
+<li>姿勢估計模型：AlphaPose HALPE26（AP，經 Sports2D，只有 2D）與 MediaPipe BlazePose GHUM（BP，有 2D 與估計的 3D），都用預設預訓練權重，沒有針對羽球微調。</li>
+<li>運動學比較：關節角度與關節間距離（以小腿長正規化），共比較 311,411 格；指標包括 MAE、RMSE、Bland–Altman 一致性界限、ICC。</li>
+<li>分類：以 25 格（0.5 秒）窗口，用預先計算的運動學特徵，比較 CNN1D、RNN、LSTM、Bi-LSTM 與隨機森林基線，做三項任務：擊球偵測（擊球／非擊球）、握拍分類（正手／反手／頭頂）、擊球種類分類（21 類）。P1–P5 作訓練集並做留一人交叉驗證，P6 作最終留出測試；報告 macro-F1。</li>
+</ul></li>
+<li><p><strong>結果</strong>：</p>
+<ul>
+<li>關節角度誤差：各配對 MAE 17.00°–36.28°，RMSE 24.90°–48.02°。最低為 QTM 2D 對 AP 2D（MAE 17.00°，RMSE 24.90°），最高為 QTM 2D 對 BP 3D（MAE 36.28°，RMSE 48.02°）。</li>
+<li>關節間距離誤差：MAE 0.17–0.65，RMSE 0.25–0.90（以小腿長為單位的比例）。</li>
+<li>一致性：關節角度 ICC 0.02–0.70；QTM 2D 對 AP 2D、QTM 2D 對 BP 2D 最高（ICC 0.70）。Bland–Altman 平均差 −9.22° 至 10.41°，一致性界限很寬（上界 34.29°–93.74°，下界 −93.42° 至 −32.43°）。</li>
+<li>BP 的深度估計：BP 3D 各關節點深度比的標準差約為 QTM 3D 的 1.3–2.0 倍（整體 SD 0.56 對 0.36）。</li>
+<li>擊球偵測（最終測試 macro-F1）：QTM 2D CNN1D 0.845，QTM 3D CNN1D 0.840；無標記中 AP 2D CNN1D 0.784，BP 2D CNN1D 0.751。類別極不平衡：擊球 1,816 個，非擊球 43,714 個（約 1:24）。</li>
+<li>握拍分類：BP 2D CNN1D 0.976，QTM 2D CNN1D 0.949，AP 2D CNN1D 0.931。</li>
+<li>擊球種類分類（21 類）：QTM 3D CNN1D 0.759，BP 2D CNN1D 0.671，AP 2D CNN1D 0.653。留出集每類只有 10 個樣本。</li>
+<li>CNN1D 在三項任務中最穩定；BP 的估計深度軸沒有提升分類，反而較差（例如擊球種類 CNN1D：BP 3D 0.553 對 BP 2D 0.671）。</li>
+</ul></li>
+<li><p><strong>結論</strong>：在單鏡頭、模擬轉播角度的設定下，無標記姿勢估計得出的運動學與標記式系統相比效度差，誤差大；作者認為這類系統不適合需要高測量精度的用途。但同一套資料用於模式辨識時仍有可用表現，作者建議發展「深度學習預測＋人工核對」的半自動比賽標註流程，例如利用回合中雙方輪流擊球的規則，標出可能漏掉或誤判的擊球。</p></li>
+<li><p><strong>教練應用</strong>：</p>
+<ul>
+<li>用手機或一般攝影機從場邊或後方拍下的影片，配合 MediaPipe、AlphaPose 等免費姿勢估計工具，可以用來看動作的大致形態、比較前後兩次的動作模式，或協助整理擊球片段；但<strong>不要從這種單鏡頭影片讀出「肘關節 150°」「膝屈曲多少度」之類的具體角度</strong>，本研究顯示角度誤差可達十幾度甚至三十多度（配合 <a href="13_補充_影片回饋_教練溝通_精英嚴重傷病.html#1-影片科技輔助回饋延伸-08-章影片回饋06-章回饋研究">1. 影片／科技輔助回饋（延伸 08 章「影片回饋」、06 章回饋研究）</a>、<a href="08_教練實務整合_從研究到課表.html#四動作學習練習怎麼排">四、動作學習：練習怎麼排</a>）。</li>
+<li>若要用影片量化關節角度作生物力學分析，本研究的結果不支持單鏡頭方案；需要更嚴謹的拍攝與驗證（例如多鏡頭系統，或先用自己的影片對照已知角度）。本研究沒有測試多鏡頭配置。</li>
+<li>若日後用自動工具統計擊球次數或擊球種類，應保留人工抽查，特別是擊球偵測（類別不平衡）與 21 類擊球種類（F1 約 0.65–0.76），不要把自動標註當作完全正確。</li>
+<li>本筆記推論：本研究對象是成年男性、實驗室餵球；突破隊中學生的身形與動作速度不同，而且比賽影片有對手、裁判與遮擋，實際表現可能更差，使用前宜先用自己隊伍的影片抽樣核對。</li>
+</ul></li>
+<li><p><strong>判讀界線</strong>：只有 6 名成年男性，未報告競技水平；實驗室餵球，不是比賽；單一攝影機角度；最終測試只留 1 名選手；姿勢模型未針對羽球微調；擊球偵測類別不平衡；本研究沒有評估擊球時間點的準確度，也沒有加入羽毛球軌跡。已讀全文並存 PDF。</p></li>
+</ul>
+<h2 id="判讀界線本章">判讀界線（本章）</h2>
+<ul>
+<li>本篇已讀全文（PLOS 官方 PDF 與 PMC 全文）並存 PDF。網站 <a href="https://badminton-cdsj5it2008.flowershow.me/">https://badminton-cdsj5it2008.flowershow.me/</a> 與資料夾內現有筆記均未收錄本 DOI。</li>
+<li>本篇於 2026 年 12 月 4 日新發表，尚未有其他研究重複驗證。</li>
+<li>「教練應用」中關於中學生影片、比賽遮擋、以及先用自己隊伍影片抽樣核對的部分屬推論，需自己記錄試用結果。</li>
+<li>同一週另有一篇 BMC Sports Science, Medicine and Rehabilitation 的穿戴式感測研究（Jin、Li、Li，2026-12-07）：12 名中國國家一級、右手男性選手（21.9 ± 2.2 歲），以手腕 IMU 加表面肌電辨識 7 種擊球。已讀 PMC 全文：屬實驗室分組餵球的感測與分類研究，分類的是人工核對後切好的擊球片段；作者寫明結果支持受控條件下的擊球比較，但不支持日常訓練監控，也不能用來評估負荷、技術缺陷或受傷風險。性質與上週已排除的 Gwon 等上肢肌電研究相近，因此不列入本章。</li>
+<li>同一週另有若干預印本、描述性體能剖面、期刊或設計較弱、或發表日期不在本週範圍的文章，未納入本章。</li>
+</ul>
+<p class="big"><a href="index.html">回本期目錄</a></p>
+<footer>badminton · 小選手，大目標 · <a href="../../">回首頁</a></footer>
+</main>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('theme');
+function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+try{var s=localStorage.getItem('theme');if(s)r.dataset.theme=s}catch(e){}
+function label(){if(b)b.textContent=cur()==='dark'?'☀️ 淺色':'🌙 深色'}
+label();if(b)b.onclick=function(){r.dataset.theme=cur()==='dark'?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}label()};
+document.querySelectorAll('table').forEach(function(t){if(t.classList.contains('wide'))return;var h=[].map.call(t.querySelectorAll('thead th'),function(x){return x.textContent.trim()});
+if(!h.length)return;t.classList.add('cards');t.querySelectorAll('tbody tr').forEach(function(tr){[].forEach.call(tr.children,function(td,i){if(h[i])td.setAttribute('data-label',h[i])})})});
+})();
+</script>
+</body>
+</html>
